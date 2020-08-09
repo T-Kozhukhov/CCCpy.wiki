@@ -31,7 +31,7 @@ Parameters:
 3. ``L_x`` (double) - The horizontal length of the system boundary.
 4. ``L_y`` (double) - The vertical length fo the system boundary.
 5. ``meanR`` (double) - The mean radius of particles. 
-Remaining parameters are the same as those used in CCCpy.System.setParamParticleProperties() and CCCpy.System.setParamBoundaryInformation().
+6. Remaining parameters are the same as those used in CCCpy.System.setParamParticleProperties() and CCCpy.System.setParamBoundaryInformation().
 
 Intended usage: Similar to ``setExperimentDirectory()`` above.
 
@@ -43,6 +43,6 @@ Parameters:
 2. ``density`` (double) - The intended particle density for the system.
 3. ``N`` (double) - The intended number of particles for the system.
 4. ``meanR`` (double) - The mean radius of particles. 
-Remaining parameters are the same as those used in CCCpy.System.setParamParticleProperties() and CCCpy.System.setParamBoundaryInformation().
+5. Remaining parameters are the same as those used in CCCpy.System.setParamParticleProperties() and CCCpy.System.setParamBoundaryInformation().
 
 Intended usage: Similar to ``setExperimentDirectory()`` above.
