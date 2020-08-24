@@ -9,7 +9,7 @@ Lines 11 through to 26 set up the parameters for our CCC simulation. These param
 
 Line 28 prepares the simulation. This tells CCC that all parameters for the system have been configured and will no longer be edited and the simulation can now be run at any time. This blocks further parameters for the system from being set. 
 
-Finally, to run the simulation we prepare a for loop. Within, on line 32 we tell CCC to run the simulation for 250 time steps, dumping both visualisation .vtp files and particle data .csv files. Looping over this line will have CCC run 250 steps, dump data, and keep doing so until the end of the for loop. 
+Finally, to run the simulation we prepare a for loop. Within, on line 32 we tell CCC to run the simulation for 250 time steps before dumping both visualisation .vtp files and particle data .csv files. Looping over this line will have CCC run 250 steps, dump data, and keep doing so until the end of the for loop running for a total of 250,000 time steps. 
 
 # General Usage
 More generally, the workflow of using CCCpy from Python is envisioned as such:
