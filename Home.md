@@ -10,3 +10,12 @@ Lines 11 through to 26 set up the parameters for our CCC simulation. These param
 Line 28 prepares the simulation. This tells CCC that all parameters for the system have been configured and will no longer be edited and the simulation can now be run at any time. This blocks further parameters for the system from being set. 
 
 Finally, to run the simulation we prepare a for loop. Within, on line 32 we tell CCC to run the simulation for 250 time steps, dumping both visualisation .vtp files and particle data .csv files. Looping over this line will have CCC run 250 steps, dump data, and keep doing so until the end of the for loop. 
+
+# General Usage
+More generally, the workflow of using CCCpy from Python is envisioned as such:
+1. Import CCCpy
+2. Set up parameters for the simulation
+3. Call prepareSimulation() to lock in the simulation parameters ready for use
+4. Call runSimulation() and auxillary functions as necessary
+
+Documentation on the allowed Python calls can be found by calling help(CCCpy) after importing the module, including all member functions and their associated parameters. Note that in this documentation the string type may sometimes be denoted as 'unicode' rather than 'string'. Further information on each function can be found by investigating include/System.h and src/System.cpp as each Python call is bound to one of the public functions in the System class. Parameter names and outputs are very similar to the original CCC code. 
