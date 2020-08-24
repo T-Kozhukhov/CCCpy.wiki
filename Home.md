@@ -18,6 +18,6 @@ More generally, the workflow of using CCCpy from Python is envisioned as such:
 3. Call prepareSimulation() to lock in the simulation parameters ready for use
 4. Call runSimulation() and auxillary functions as necessary
 
-Documentation on the allowed Python calls can be found by calling help(CCCpy) after importing the module, which prints all member functions and their associated parameters. Note that for some reason the string type may sometimes be denoted as 'unicode' rather than 'string' within this built in documentation. When setting simulation parameter their names are very similar to the original CCC code. Similarly, simulation output is of a near identical format to CCC except for a few additions to make analysis easier. 
+Documentation on the allowed Python calls can be found by calling ``help(CCCpy)`` after importing the module, which prints all member functions and their associated parameters. Note that for some reason the string type may sometimes be denoted as 'unicode' rather than 'string' within this built in documentation. When setting simulation parameter their names are very similar to the original CCC code. Similarly, simulation output is of a near identical format to CCC except for a few additions to make analysis easier. 
 
 If you are competent with reading C++ then further information on each function can be found by investigating include/System.h and src/System.cpp as each Python call is bound to one of the public functions in the System class. 
